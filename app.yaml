@@ -1,0 +1,29 @@
+# Databricks App configuration for Weather MCP Server
+# This configures how the app runs in Databricks Apps environment
+
+command:
+  - "uvicorn"
+  - "weather_mcp_server:app"
+  - "--host"
+  - "0.0.0.0"
+  - "--port"
+  - "8000"
+
+resources:
+  # MCP server is lightweight - doesn't need much compute
+  cpu: 0.5
+  memory: 1Gi
+
+env:
+  # Databricks Apps automatically provides PORT, but we set a default
+  - name: PORT
+    value: "8000"
+  # Logging level for uvicorn
+  - name: LOG_LEVEL
+    value: "info"
+
+# Allow unauthenticated access for Agent Bricks MCP integration
+access:
+  - name: "public"
+    auth:
+      type: "none"
