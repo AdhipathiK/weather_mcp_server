@@ -1,10 +1,3 @@
-# Weather MCP Server - Homework Submission
-
-**Student**: Adhipathi Kannan  
-**Date**: 2026-08-08  
-**Assignment**: Build Your Own Weather-Prediction MCP Server + Agent  
-**Weather API**: Open-Meteo (no API key required)
-
 ## Overview
 
 This project implements a Model Context Protocol (MCP) server that exposes weather forecast tools, backed by the Open-Meteo API. It can be deployed as a Databricks App and integrated with Agent Bricks to answer natural-language weather questions.
@@ -312,25 +305,3 @@ The rest of the week looks mostly dry!"
 **Solution**: Open-Meteo may be temporarily unavailable. Retry after a minute.
 
 ---
-
-## Submission Checklist
-
-- ✅ **MCP server** built with FastMCP (`weather_mcp_server.py`)
-- ✅ **3 required tools** implemented with clear docstrings
-- ✅ **API adapter module** (`weather_broker.py`) - no raw requests in tool functions
-- ✅ **No hardcoded secrets** (Open-Meteo needs no key; pattern shown for other APIs)
-- ✅ **app.yaml** and **requirements.txt** present
-- ✅ **README.md** with architecture, setup steps, and examples
-- ✅ **Prediction tool** applies decision logic (not just a passthrough)
-- ✅ **Error handling** returns clean JSON, no stack traces to client
-
----
-
-## License & Attribution
-
-This project is for educational purposes (Databricks homework assignment).  
-Weather data provided by [Open-Meteo.com](https://open-meteo.com) under CC BY 4.0 license.
-
----
-
-**Ready to deploy!** Follow the setup instructions above to get your weather MCP server running.
